@@ -1,0 +1,6 @@
+{
+  "name": "Nagar Pathau",
+  "description": "Complete bike and auto-rickshaw ride booking and management system exclusively for Barbardiya Municipality, Bardiya, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
